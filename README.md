@@ -70,7 +70,7 @@ La lógica del proyecto está diseñada para permitir la incorporación de nuevo
 
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/tu-usuario/bienes-raices.git
+   git clone https://github.com/joivmat/bienes-raices.git
 2. Instalar dependencias:
    ```bash
    npm install
